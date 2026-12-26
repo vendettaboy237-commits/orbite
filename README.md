@@ -68,7 +68,7 @@ Orbite s'utilise dans le navigateur sur [orbitesocial.ca](https://orbitesocial.c
 
 <div align="center">
 
-**Orbite** · Réseau social indépendant conçu au Québec 🇨🇦
+**Orbite** · Réseau social indépendant conçu au Canada 🇨🇦
 
 [orbitesocial.ca](https://orbitesocial.ca)
 
