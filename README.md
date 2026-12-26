@@ -4,7 +4,7 @@
 
 > Page officielle de présentation de l'application. Le code source d'Orbite reste privé et n'est pas publié ici.
 
-**Le réseau social québécois — pensé pour les vraies connexions.**
+**L'élan d'une révolution partagée.**
 
 Fil d'actualité · Reels · Messagerie chiffrée · Événements · Carte vivante · Covoiturage · Marketplace · Mini-jeux · Clubs audio
 
