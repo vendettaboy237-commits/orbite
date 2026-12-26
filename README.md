@@ -1,14 +1,16 @@
 <div align="center">
 
-# 🪐 Orbite — Téléchargement Android
+# 🪐 Orbite
 
-> Dépôt officiel de téléchargement de l'application. Le code source d'Orbite reste privé et n'est pas publié ici.
+> Page officielle de présentation de l'application. Le code source d'Orbite reste privé et n'est pas publié ici.
 
 **Le réseau social québécois — pensé pour les vraies connexions.**
 
 Fil d'actualité · Reels · Messagerie chiffrée · Événements · Carte vivante · Covoiturage · Marketplace · Mini-jeux · Clubs audio
 
-[![Télécharger l'application](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-l%27application%20Android-6d28d9?style=for-the-badge&logo=android)](https://orbitesocial.ca/orbite-latest.apk)
+**En test sur Android et iPhone**
+
+[![Demander mon accès](https://img.shields.io/badge/Demander-mon%20acc%C3%A8s-6d28d9?style=for-the-badge)](https://orbitesocial.ca/telecharger?acces=test)
 
 [Site web](https://orbitesocial.ca) · [Version web (PWA)](https://orbitesocial.ca) · [Notes de version](https://orbitesocial.ca/telecharger)
 
@@ -16,35 +18,19 @@ Fil d'actualité · Reels · Messagerie chiffrée · Événements · Carte vivan
 
 ---
 
-## 📲 Installer Orbite sur Android
+## 📲 Essayer Orbite sur ton téléphone
 
-### 1. Télécharger l'application
+Les applis Android et iPhone sont **en test** : elles ne sont pas encore offertes à tout le monde.
 
-Rends-toi sur la page la page [**Télécharger**](https://orbitesocial.ca/telecharger) et récupère le fichier **APK** de la version la plus récente — ou touche simplement le gros bouton ci-dessus.
+1. Ouvre [**Demander mon accès**](https://orbitesocial.ca/telecharger?acces=test) et choisis Android ou iPhone.
+2. Tu reçois ton accès par courriel. Ton courriel sert seulement à te donner l'accès au test.
+3. Suis le lien du courriel pour installer Orbite.
 
-> 💡 **Pas sur ton téléphone ?** Télécharge le fichier sur ton ordinateur puis transfère-le sur ton téléphone (câble USB, Drive, courriel…), ou ouvre simplement cette page depuis le navigateur de ton téléphone.
+> 💡 **Sur iPhone, en attendant** : ouvre [orbitesocial.ca](https://orbitesocial.ca) dans Safari, touche **Partager**, puis **Sur l'écran d'accueil**.
 
-### 2. Autoriser l'installation
+## 💻 Sur ordinateur
 
-Android bloque par défaut les applications installées hors du Play Store. À la première installation :
-
-1. Touche le fichier APK téléchargé (notification ou dossier **Téléchargements**).
-2. Android affiche *« Pour des raisons de sécurité, ton téléphone n'est pas autorisé à installer des applications inconnues de cette source »*.
-3. Touche **Paramètres**, puis autorise **Installer des applications inconnues** pour ton navigateur ou ton gestionnaire de fichiers.
-4. Reviens à l'installation et touche **Installer**.
-
-### 3. Créer ton compte
-
-Ouvre Orbite, crée ton compte avec ton courriel, confirme le courriel reçu — et bienvenue. 🎉
-
----
-
-## 🔄 Mettre à jour
-
-**Tu as déjà Orbite ?** Deux façons de mettre à jour :
-
-- **Depuis l'application** : Paramètres → **Mises à jour** — l'app te propose la nouvelle version et la télécharge elle-même.
-- **Manuellement** : télécharge le dernier APK ci-dessus et installe-le par-dessus l'ancienne version. **Tes données sont conservées** — ne désinstalle pas l'application avant la mise à jour.
+Orbite s'utilise dans le navigateur sur [orbitesocial.ca](https://orbitesocial.ca), ou avec l'appli pour ordinateur offerte sur la page [Télécharger](https://orbitesocial.ca/telecharger).
 
 ---
 
@@ -52,8 +38,8 @@ Ouvre Orbite, crée ton compte avec ton courriel, confirme le courriel reçu —
 
 | | |
 |---|---|
-| **Système** | Android 8.0 (Oreo) ou plus récent |
-| **Espace** | ~100 Mo libres |
+| **Appli Android (en test)** | Android 8.0 (Oreo) ou plus récent |
+| **Espace sur Android** | ~100 Mo libres |
 | **Compte** | Adresse courriel valide (confirmation requise) |
 | **Aussi disponible** | Version web complète sur [orbitesocial.ca](https://orbitesocial.ca) — installable comme application (PWA) sur iPhone, Android et ordinateur |
 
@@ -61,7 +47,7 @@ Ouvre Orbite, crée ton compte avec ton courriel, confirme le courriel reçu —
 
 ## 🔏 Confiance et sécurité
 
-- Chaque version publiée ici est **signée numériquement** par Orbite : Android refuse d'installer un APK signé par quelqu'un d'autre.
+- Pendant le test, l'appli s'installe **seulement avec l'accès reçu par courriel**, jamais par un fichier.
 - Les conversations privées bénéficient d'un **chiffrement de bout en bout** et de protections contre les captures d'écran.
 - Signalement et blocage disponibles partout, modération assistée par IA sur les contenus publiés.
 
